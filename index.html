@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>TM Power Solutions | Solar, Ashongman Estate</title>
+<meta name="description" content="TM Power Solutions, Ashongman Estate, Accra. Solar installation for homes, businesses and institutions, batteries, inverters, boreholes and street lights.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Raleway:wght@700;800;900&family=Overpass:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--g:#117a40;--gd:#0a4a28;--o:#ef7522;--ink:#123222;--sky:#e9f4fb}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:60px;-webkit-text-size-adjust:100%}
+body{margin:0;background:#fff;color:var(--ink);font:400 18px/1.55 Overpass,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}a{color:inherit}
+h1,h2,h3{font-family:Raleway,sans-serif;font-weight:900;line-height:1.05;margin:0;letter-spacing:-.02em;font-feature-settings:"lnum";text-wrap:balance}
+:focus-visible{outline:3px solid var(--o);outline-offset:3px}
+.w{width:min(1140px,100% - 40px);margin:auto}
+/* the day: a sun that moves along the menu as you scroll */
+.day{position:sticky;top:0;z-index:9;background:#fff;border-bottom:1px solid #d7e6dd}
+.day .w{display:flex;justify-content:space-between;position:relative;padding:13px 0}
+.day a{text-decoration:none;font-weight:700;font-size:16px;padding:3px 0}.day a:hover{color:var(--g)}
+.day i{position:absolute;bottom:-9px;left:0;width:18px;height:18px;border-radius:50%;background:var(--o);box-shadow:0 0 0 5px #ef752233;pointer-events:none}
+.hero{background:radial-gradient(420px 190px at 14% 92%,#fff,transparent),radial-gradient(500px 200px at 60% 8%,#fff,transparent),radial-gradient(360px 160px at 92% 80%,#fff,transparent),linear-gradient(#bfe0f5,var(--sky));overflow:hidden}
+.hero .w{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:56px;align-items:center;padding:38px 0 54px}
+.hero .logo{width:255px;margin-bottom:34px}
+.hero h1{font-size:clamp(44px,5.5vw,76px);color:var(--gd)}.hero p{margin:18px 0 28px;font-size:20px;max-width:24em}
+.cta{display:inline-block;border:0;cursor:pointer;background:var(--g);color:#fff;font:700 19px/1.2 Overpass,sans-serif;text-decoration:none;padding:18px 28px;border-radius:6px;box-shadow:inset 0 -4px #0a4a28}
+.cta:hover{background:#0d6535}
+.panel{position:relative;transform:perspective(1200px) rotateY(-9deg) rotateX(3deg);border:9px solid #dfe5ea;border-radius:4px;box-shadow:-18px 30px 50px #0a1a2c4d;background:#fff}
+.panel img{width:100%;aspect-ratio:1.12;object-fit:cover}
+.panel:after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,#ffffffd9 3px,transparent 3px) 0 0/25% 100%,linear-gradient(#ffffffd9 3px,transparent 3px) 0 0/100% 33.33%;opacity:.85}
+/* night */
+.night{background:radial-gradient(circle,#fff8 1px,transparent 1.5px) 0 0/97px 83px,radial-gradient(circle,#fff5 1px,transparent 1.5px) 31px 47px/131px 113px,linear-gradient(#07121f,#12304a);color:#fff;padding:84px 0 0;overflow:hidden}
+.night h2{font-size:clamp(36px,4.6vw,60px)}.night .in{margin:12px 0 38px;font-size:20px;color:#d4e2ee;max-width:32em}
+.pair{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:54px;align-items:end}
+.board{background:#e7eaec;color:#1d2a33;border-radius:10px;padding:24px;border:5px solid #c9d0d4;margin-bottom:70px}
+.sw{display:grid;grid-template-columns:1fr 1fr;gap:10px 22px;margin:0 0 20px;padding:0;border:0}
+.sw label{display:flex;align-items:center;gap:13px;cursor:pointer;font-weight:700;font-size:17px;line-height:1.2;min-height:58px}
+.sw input{appearance:none;flex:none;width:34px;height:54px;margin:0;border-radius:5px;background:#26333c;position:relative;cursor:pointer;border:3px solid #fff;box-shadow:0 0 0 1px #9aa6ad}
+.sw input:after{content:"";position:absolute;left:5px;right:5px;bottom:4px;height:19px;border-radius:3px;background:#8d9ba4;transition:transform .16s}
+.sw input:checked{background:var(--g)}.sw input:checked:after{transform:translateY(-21px);background:#fff}
+.board .f{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.board .f label{font-size:15px;font-weight:600}.board .f select,.board .f input{display:block;width:100%;font:400 17px Overpass,sans-serif;padding:12px 10px;border:1px solid #82909a;border-radius:5px;background:#fff;color:#1d2a33;margin-top:4px;height:50px}
+.err{color:#a3140b;font-weight:700;margin:12px 0 8px;min-height:1.5em;font-size:16px}.board .cta{width:100%}
+.house{width:100%;display:block;height:auto}
+.rm rect.b{fill:#0d1c2b;transition:fill .35s}.rm .ic{fill:none;stroke:#37506a;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;transition:stroke .35s}
+.rm.on rect.b{fill:#ffd98a}.rm.on .ic{stroke:#6b3503}
+.grid2{fill:#18579c;stroke:#cfe0ef;stroke-width:2}
+/* what we do */
+.do{background:linear-gradient(90deg,#117a400d 1px,transparent 1px) 0 0/64px 100%,linear-gradient(#117a400d 1px,transparent 1px) 0 0/100% 64px,#f7fbf8;padding:84px 0}
+.do h2,.jobs h2{font-size:clamp(34px,4.2vw,54px);color:var(--gd)}
+.cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:64px;margin-top:30px}
+.cols h3{font-size:clamp(25px,2.7vw,34px);color:#b64c05;margin:0 0 6px}
+.cols .m p{margin:0 0 24px;max-width:30em}
+.prod{background:#fff;border:2px solid var(--g);align-self:start}.prod b{display:block;background:var(--g);color:#fff;font:800 21px/1.2 Raleway,sans-serif;padding:14px 22px}
+.prod ul{list-style:none;margin:0;padding:12px 22px 18px}.prod li{padding:6px 0;font-weight:600}
+/* jobs */
+.jobs{padding:84px 0;background:linear-gradient(#cfe7f6,#f3f9fd)}
+.mos{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:10px;margin-top:28px}
+.mos figure{margin:0;position:relative;overflow:hidden}.mos img{width:100%;height:100%;object-fit:cover}
+.mos figure:nth-child(1){grid-column:span 3;grid-row:span 2}.mos figure:nth-child(2){grid-row:span 2}.mos figure:nth-child(5){grid-column:span 2}
+.mos figcaption{position:absolute;left:0;bottom:0;background:#fff;color:var(--ink);font-weight:600;font-size:15px;padding:6px 12px}
+/* reviews on inverter screens */
+.say{background:linear-gradient(135deg,#f1f3f4,#d9dfe2);padding:84px 0}
+.say h2{font-size:clamp(34px,4.2vw,54px)}.say .w>p{margin:8px 0 30px}
+.scr{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:24px}.scr>div{display:grid;gap:24px}
+blockquote{margin:0;background:#fbfcfc;border-radius:22px;padding:18px;box-shadow:0 2px 0 #b8c2c7,0 10px 24px #0a1a2c1f;display:flex;flex-direction:column}
+blockquote p{flex:1;margin:0;background:#0f2a22;color:#b9f5cf;border-radius:12px;padding:22px 24px;font-size:19px}
+.scr>blockquote p{font-size:clamp(23px,2.6vw,33px);line-height:1.35;padding:36px}
+blockquote footer{display:flex;align-items:center;gap:10px;padding:14px 8px 2px;font-weight:600;font-size:16px}blockquote footer:before{content:"";width:12px;height:12px;border-radius:50%;background:#23b15c;box-shadow:0 0 8px #23b15c}
+/* street light over the address */
+.end{background:radial-gradient(circle,#ffffff14 1px,transparent 1.6px) 0 0/90px 70px,linear-gradient(#0c3a22,#072416);color:#fff;position:relative;overflow:hidden}
+.end .w{display:grid;grid-template-columns:230px minmax(0,1fr);gap:40px;position:relative;min-height:540px}
+.end svg{position:absolute;left:0;bottom:0;height:520px;width:auto}
+.cone{position:absolute;left:170px;top:82px;width:760px;height:560px;background:linear-gradient(#ffe9b03d,#ffe9b000 92%);clip-path:polygon(0 0,50px 0,100% 100%,0 100%);pointer-events:none}
+.ad{grid-column:2;padding:110px 0 70px 60px;position:relative}.ad h2{font-size:clamp(34px,4.4vw,56px)}
+.ad .n{display:block;font:900 clamp(40px,5.4vw,68px)/1.1 Raleway,sans-serif;font-feature-settings:"lnum";color:#ffb37c;text-decoration:none;margin:18px 0 2px}
+.ad p{margin:8px 0}.ad .cta{background:var(--o);color:#1c0d02;box-shadow:inset 0 -4px #b64c05;margin-top:20px}
+@media(max-width:800px){
+.hero .w{grid-template-columns:1fr;gap:34px;padding:24px 0 44px}.hero .logo{width:190px;margin:0 auto 20px}.hero h1,.hero p{text-align:center}.hero h1{font-size:44px}.hero p{margin:12px auto 20px;font-size:18px}.hero .cta{display:block;text-align:center}.panel{transform:none;border-width:7px}
+.day a{font-size:15px}
+.night,.do,.jobs,.say{padding-top:60px}.do,.jobs,.say{padding-bottom:60px}.pair{grid-template-columns:1fr;gap:0}.board{padding:16px;margin:0 0 56px;order:2}.house{order:1;width:250px;margin:-14px auto 0}
+.sw{gap:8px 12px}.sw label{font-size:16px;gap:10px}
+.cols,.scr{grid-template-columns:1fr;gap:34px}.scr{gap:20px}.scr>blockquote p{padding:24px}
+.mos{grid-template-columns:1fr 1fr;grid-auto-rows:165px}.mos figure:nth-child(1){grid-column:span 2;grid-row:span 1}
+.end .w{display:block;min-height:0}.end svg,.cone{display:none}.ad{padding:60px 0}
+}
+@media(max-width:420px){.board .f{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:no-preference){.fan{transform-box:fill-box;transform-origin:center}.on .fan{animation:sp 1s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}}
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+<header class="hero" id="top"><div class="w"><div><img class="logo" src="img/logo.png" alt="TM Power Solutions" width="780" height="250"><h1>Keep your power on</h1><p>Solar for homes, businesses and institutions, from Ashongman Estate, Accra.</p><a class="cta" href="#night">Choose what stays on</a></div>
+<div class="panel"><img src="img/roof.jpg" alt="Solar panels on a red roof, a TM Power Solutions job" width="1280" height="1280" fetchpriority="high"></div></div></header>
+<nav class="day" aria-label="Sections"><div class="w"><a href="#night">Quote</a><a href="#do">Services</a><a href="#jobs">Our work</a><a href="#end">Contact</a><i id="sun"></i></div></nav>
+<main>
+<section class="night" id="night"><div class="w"><h2>When the light goes off, what must stay on?</h2><p class="in">Flip the switches and send us your list on WhatsApp for a quote.</p>
+<form id="f" class="pair" novalidate><div class="board"><fieldset class="sw" aria-label="What must stay on"><label><input type="checkbox" value="lights and phones">Lights, phones</label><label><input type="checkbox" value="TV and Wi-Fi">TV, Wi-Fi</label><label><input type="checkbox" value="fans">Fans</label><label><input type="checkbox" value="fridge or freezer">Fridge, freezer</label><label><input type="checkbox" value="air conditioner">Air conditioner</label><label><input type="checkbox" value="water pump">Water pump</label></fieldset>
+<div class="f"><label>Place<select id="pl"><option>home</option><option>shop</option><option>office</option><option>school</option><option>church or mosque</option><option>clinic</option><option>farm</option></select></label><label>Area<input id="ar" maxlength="50" placeholder="e.g. Dome" autocomplete="off"></label></div><p class="err" id="er" role="alert"></p><button class="cta">Ask for a quote</button></div>
+<svg class="house" viewBox="0 0 620 560" aria-hidden="true"><path d="M40 205 310 60l270 145z" fill="#8d2f23"/><path d="M250 112h120l100 78H150z" class="grid2"/><path d="M310 112v78M280 112l-50 78M340 112l50 78M216 138h188M183 164h254" stroke="#cfe0ef" stroke-width="2" fill="none"/><rect x="62" y="205" width="496" height="355" fill="#24384b"/>
+<g class="rm" data-k="0"><rect class="b" x="78" y="221" width="148" height="152"/><path class="ic" d="M152 250v18M130 296a22 22 0 1 1 44 0c0 14-10 15-10 28h-24c0-13-10-14-10-28zM143 336h18"/></g>
+<g class="rm" data-k="1"><rect class="b" x="236" y="221" width="148" height="152"/><path class="ic" d="M266 272h88v56h-88zM296 345h28M310 328v17M288 252a30 30 0 0 1 44 0M299 262a15 15 0 0 1 22 0"/></g>
+<g class="rm" data-k="2"><rect class="b" x="394" y="221" width="148" height="152"/><path class="ic" d="M468 221v48"/><g class="fan"><path class="ic" d="M468 300c-8-26 22-40 26-22 3 12-12 18-26 22zM468 300c26-8 40 22 22 26-12 3-18-12-22-26zM468 300c8 26-22 40-26 22-3-12 12-18 26-22zM468 300c-26 8-40-22-22-26 12-3 18 12 22 26z"/></g></g>
+<g class="rm" data-k="3"><rect class="b" x="78" y="383" width="148" height="177"/><path class="ic" d="M120 412h64v132h-64zM120 458h64M132 428v16M132 474v28"/></g>
+<g class="rm" data-k="4"><rect class="b" x="236" y="383" width="148" height="177"/><path class="ic" d="M258 412h104v40h-104zM272 440h76M280 468c-6 12 6 18 0 32M310 468c-6 12 6 18 0 32M340 468c-6 12 6 18 0 32"/></g>
+<g class="rm" data-k="5"><rect class="b" x="394" y="383" width="148" height="177"/><path class="ic" d="M430 548v-64h56v-16h30v22M444 484v-34h28v34M516 506c-8 12-12 18-12 24a12 12 0 0 0 24 0c0-6-4-12-12-24z"/></g></svg></form></div></section>
+<section class="do" id="do"><div class="w"><h2>What we install</h2><div class="cols"><div class="m"><h3>Solar for homes</h3><p>Panels, inverter and lithium batteries.</p><h3>Businesses and institutions</h3><p>Commercial and government installations.</p><h3>Boreholes and water heaters</h3><p>Pump water and heat it with the sun.</p><h3>Lighting and electricals</h3><p>Solar street lights, LED lighting and general electrical work.</p></div><div class="prod"><b>We also sell</b><ul><li>Solar panels</li><li>Inverters</li><li>Lithium batteries</li><li>Solar street lights</li><li>Solar water heaters</li><li>DC cables, breakers and surge protection</li></ul></div></div></div></section>
+<section class="jobs" id="jobs"><div class="w"><h2>Jobs we have done</h2><div class="mos"><figure><img src="img/field.jpg" alt="Rows of ground-mounted solar panels seen from above" width="1000" height="563" loading="lazy"><figcaption>Ground-mounted panels</figcaption></figure><figure><img src="img/crew.jpg" alt="Crew on a roof beside rows of panels" width="810" height="1080" loading="lazy"><figcaption>On the roof</figcaption></figure><figure><img src="img/battery.jpg" alt="Two tall battery racks" width="963" height="1280" loading="lazy"><figcaption>Battery racks</figcaption></figure><figure><img src="img/home.jpg" alt="Inverter and battery against a purple wall" width="960" height="1280" loading="lazy"><figcaption>Inverter and battery</figcaption></figure><figure><img src="img/inverter.jpg" alt="Two wall-mounted inverters" width="1280" height="1280" loading="lazy"><figcaption>Two inverters</figcaption></figure></div></div></section>
+<section class="say"><div class="w"><h2>What customers report</h2><p>4.9 from 27 reviews on Google (November 2026)</p><div class="scr"><blockquote><p>“These guys are experts in the field. They are always available to provide assistance even after the installation”</p><footer>Pognaa Kambah, Google review</footer></blockquote><div><blockquote><p>“They provide quality, reliable and neat work.”</p><footer>Isaac Abane</footer></blockquote><blockquote><p>“They’re the best when it comes to solar energy”</p><footer>Vital Badasu</footer></blockquote></div></div></div></section>
+<section class="end" id="end"><div class="w"><div class="cone"></div><svg viewBox="0 0 230 520" aria-hidden="true"><path d="M92 520V70h12v450z" fill="#8fa39a"/><path d="M20 44 150 12l16 30L36 74z" fill="#18579c" stroke="#cfe0ef" stroke-width="3"/><path d="M98 120c30-40 60-56 84-58" fill="none" stroke="#8fa39a" stroke-width="8"/><path d="M168 54h52v12h-52z" fill="#ffe9b0"/></svg>
+<div class="ad"><h2>Talk to us</h2><a class="n" href="tel:+233598489089">059 848 9089</a><p>or <a href="tel:+233598872428">059 887 2428</a></p><p>Ayensu Close, Ashongman Estate, Accra</p><p>Monday to Saturday, 8am to 6pm</p><p><a href="mailto:tmpowersolutions18@gmail.com">tmpowersolutions18@gmail.com</a></p><a class="cta" href="https://www.google.com/maps/search/?api=1&amp;query=TM+POWER+SOLUTIONS+Ayensu+Close+Accra" target="_blank" rel="noopener">Get directions</a></div></div></section>
+</main>
+<script>
+var $=function(i){return document.getElementById(i)},B=[].slice.call(document.querySelectorAll('.sw input'));
+B.forEach(function(b,i){function p(){document.querySelector('.rm[data-k="'+i+'"]').classList.toggle('on',b.checked);if(b.checked)$('er').textContent=''}b.addEventListener('change',p);p()});
+$('f').addEventListener('submit',function(e){e.preventDefault();var L=B.filter(function(b){return b.checked}).map(function(b){return b.value});
+ if(!L.length){$('er').textContent='Please switch on at least one thing.';B[0].focus();return}
+ var t=L.length>1?L.slice(0,-1).join(', ')+' and '+L[L.length-1]:L[0],a=$('ar').value.trim().replace(/\s+/g,' ');
+ var m='Hello TM Power Solutions. I would like a solar quote for my '+$('pl').value+(a?' in '+a:'')+'. When the light goes off I want to keep on: '+t+'.';
+ window.__last=m;window.open('https://wa.me/233598489089?text='+encodeURIComponent(m),'_blank','noopener')});
+function sun(){var d=document.documentElement,k=d.scrollTop/Math.max(1,d.scrollHeight-d.clientHeight),s=$('sun');s.style.transform='translateX('+Math.min(1,k)*(s.parentNode.clientWidth-18)+'px)'}
+addEventListener('scroll',sun,{passive:true});addEventListener('resize',sun);sun();
+</script>
+
+<!-- jb-credit -->
+<div class="jb-credit" style="all:revert;display:block;margin:0;padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px));background:#111;color:#cfcfcf;font:500 13px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif;text-align:center;position:relative;z-index:1">Website designed by <b style="color:#fff;white-space:nowrap">Joseph Bortey</b> · <a href="tel:+233265768743" style="color:#fff;text-decoration:underline;white-space:nowrap">026 576 8743</a></div>
+<style>@media (max-width:760px){.jb-credit{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}}</style>
+<img src="https://hits.sh/josephbortey2003-droid.github.io/tmpower-demo.svg" alt="" width="1" height="1" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none" referrerpolicy="no-referrer" loading="eager">
+</body>
+</html>
